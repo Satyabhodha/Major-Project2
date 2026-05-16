@@ -1,0 +1,678 @@
+Timestamp,Image,Disaster Type,Confidence,Severity
+2026-05-02 07:41:41,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 07:41:44,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 07:41:49,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 07:41:54,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:41:59,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:42:05,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 07:42:09,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-02 07:42:14,static/images\disaster48.jpg,Uncertain / Needs Review,0.5832,0
+2026-05-02 07:42:19,static/images\disaster54.jpg,No Disaster,1.0,10
+2026-05-02 07:42:24,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 07:42:29,static/images\disaster44.jpg,Uncertain / Needs Review,0.5657,0
+2026-05-02 07:42:34,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 07:42:40,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 07:42:44,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:42:50,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 07:42:54,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 07:42:59,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 07:43:04,static/images\disaster31.jpg,Uncertain / Needs Review,0.584,0
+2026-05-02 07:43:16,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 07:43:19,static/images\disaster55.jpg,No Disaster,1.0,10
+2026-05-02 07:43:24,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 07:43:30,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 07:43:35,static/images\disaster55.jpg,No Disaster,1.0,10
+2026-05-02 07:43:40,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 07:43:45,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:43:50,static/images\disaster53.jpg,No Disaster,1.0,10
+2026-05-02 07:43:55,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-02 07:44:00,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 07:44:05,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-02 07:44:10,static/images\disaster53.jpg,No Disaster,1.0,10
+2026-05-02 07:44:15,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 07:44:20,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 07:44:25,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 07:44:29,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 07:44:34,static/images\disaster53.jpg,No Disaster,1.0,10
+2026-05-02 07:44:39,static/images\disaster10.jpg,Uncertain / Needs Review,0.5037,0
+2026-05-02 07:44:45,static/images\disaster44.jpg,Uncertain / Needs Review,0.5657,0
+2026-05-02 07:44:50,static/images\disaster54.jpg,No Disaster,1.0,10
+2026-05-02 07:44:55,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 07:45:00,static/images\disaster50.jpg,Uncertain / Needs Review,0.5304,0
+2026-05-02 07:45:05,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 07:45:10,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:45:15,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 07:45:20,static/images\disaster31.jpg,Uncertain / Needs Review,0.584,0
+2026-05-02 07:45:25,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 07:45:30,static/images\disaster44.jpg,Uncertain / Needs Review,0.5657,0
+2026-05-02 07:45:35,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-02 07:45:40,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 07:46:10,static/images\disaster53.jpg,No Disaster,1.0,10
+2026-05-02 07:46:14,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 07:46:19,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 07:46:24,static/images\disaster50.jpg,Uncertain / Needs Review,0.5304,0
+2026-05-02 07:46:29,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 07:46:34,static/images\disaster12.jpg,No Disaster,0.9933,10
+2026-05-02 07:46:39,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 07:46:45,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 07:46:50,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 07:46:55,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-02 07:47:00,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 07:47:05,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 07:47:10,static/images\disaster13.jpg,Uncertain / Needs Review,0.5149,0
+2026-05-02 07:47:15,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-02 07:47:20,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-02 07:47:25,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 07:47:30,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 07:47:35,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 07:48:30,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 07:49:30,static/images\disaster55.jpg,No Disaster,1.0,10
+2026-05-02 07:50:30,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 07:51:39,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 07:51:42,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 07:51:47,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 07:51:52,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 07:51:57,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 07:52:02,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 07:52:07,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 07:52:12,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 07:52:17,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 07:52:22,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 07:52:27,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 07:52:32,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-02 07:52:37,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 07:52:42,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 07:52:48,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 07:52:53,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 07:52:58,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 07:53:03,static/images\disaster3.jpg,No Disaster,0.8478,0
+2026-05-02 07:53:08,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 07:53:13,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 07:53:18,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-02 07:53:23,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 07:53:28,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-02 07:53:33,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 07:53:38,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-02 07:53:43,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 07:54:30,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 07:55:30,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-02 07:56:30,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 07:57:30,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 08:01:26,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:01:29,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:01:34,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 08:01:39,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:01:44,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:01:49,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:01:54,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:01:59,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:02:04,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-02 08:02:09,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 08:02:14,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:02:19,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:02:24,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-02 08:02:29,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:02:34,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 08:02:39,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:02:44,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 08:02:49,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:02:54,static/images\disaster3.jpg,No Disaster,0.8478,1
+2026-05-02 08:02:59,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:03:04,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:03:09,static/images\disaster54.jpg,No Disaster,1.0,2
+2026-05-02 08:03:14,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:03:19,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:03:24,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:03:29,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:03:34,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:03:39,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:03:44,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:03:49,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:03:54,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:03:59,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:04:04,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:04:09,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:04:14,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 08:04:19,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:04:24,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-02 08:04:29,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:04:34,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:04:39,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:04:44,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:04:49,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 08:04:54,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:04:59,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 08:05:04,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 08:05:09,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:05:30,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-02 08:06:30,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:07:30,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:08:30,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:09:32,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:10:30,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-02 08:11:32,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 08:12:30,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 08:13:30,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-02 08:14:12,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-02 08:14:15,static/images\disaster53.jpg,No Disaster,1.0,0
+2026-05-02 08:14:20,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 08:14:25,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:14:30,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:14:35,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:14:40,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 08:14:46,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 08:14:50,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 08:14:55,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:15:00,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:15:05,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:15:10,static/images\disaster12.jpg,No Disaster,0.9933,0
+2026-05-02 08:15:15,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-02 08:15:20,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:15:25,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:15:30,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 08:15:35,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:15:40,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:15:45,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:15:50,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:15:55,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:16:00,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:16:05,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:16:10,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:16:15,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-02 08:16:20,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:16:25,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:16:30,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-02 08:16:35,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:16:40,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-02 08:16:45,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:16:50,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:16:55,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-02 08:17:00,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-02 08:17:05,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:17:10,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:17:15,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:17:20,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:17:25,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:17:30,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 08:17:35,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:17:40,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:17:45,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:17:50,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:17:55,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 08:18:00,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:18:05,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:18:10,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:18:15,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:18:20,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:18:25,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 08:18:30,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 08:19:30,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:20:30,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-02 08:21:30,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:22:30,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:23:30,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:24:30,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 08:25:30,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:25:47,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:25:50,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 08:25:55,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 08:26:00,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:26:05,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-02 08:26:13,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 08:26:15,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-02 08:26:50,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 08:26:53,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:26:58,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 08:27:04,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:27:08,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:27:13,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:27:18,static/images\disaster3.jpg,No Disaster,0.8478,2
+2026-05-02 08:27:23,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-02 08:27:28,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:27:33,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:27:38,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:27:43,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:27:48,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:27:53,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:32:45,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 08:32:48,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:32:53,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:32:58,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-02 08:33:03,static/images\disaster12.jpg,No Disaster,0.9933,0
+2026-05-02 08:33:08,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 08:33:13,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:33:18,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 08:33:23,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:33:28,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-02 08:33:33,static/images\disaster55.jpg,No Disaster,1.0,0
+2026-05-02 08:33:38,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:33:43,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:33:48,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 08:33:53,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:33:58,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:34:03,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:34:08,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:34:13,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:34:18,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:34:23,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 08:34:28,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 08:34:33,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:34:38,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 08:34:43,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:34:48,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:34:53,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:34:58,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:35:03,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-02 08:35:08,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:35:13,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:35:18,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-02 08:35:23,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-02 08:35:28,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:35:33,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:35:38,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:35:43,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:35:48,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-02 08:35:53,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:35:58,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:36:03,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:36:08,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:36:13,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:36:18,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:36:23,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:36:28,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:36:33,static/images\disaster3.jpg,No Disaster,0.8478,1
+2026-05-02 08:36:38,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 08:36:43,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:36:48,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-02 08:36:53,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-02 08:36:58,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:37:03,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-02 08:37:08,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 08:37:13,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:37:18,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-02 08:37:23,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-02 08:37:28,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-02 08:37:33,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 08:37:38,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-02 08:37:43,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-02 08:37:48,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-02 08:37:53,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:37:58,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-02 08:38:03,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:38:08,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-02 08:38:13,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-02 08:38:18,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:38:23,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-02 08:38:28,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-02 08:39:29,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:40:30,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 08:41:30,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 08:42:30,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 08:43:30,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-02 08:44:33,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:45:41,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-02 08:45:44,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 08:45:49,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 08:45:54,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 08:45:59,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-02 08:46:04,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 08:46:09,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-02 08:46:14,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 08:46:19,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-02 08:46:24,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 08:46:29,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 08:46:34,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-02 08:46:39,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-02 08:46:44,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 08:46:49,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-02 08:46:54,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-02 08:46:59,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 08:47:04,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-02 10:41:32,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-02 10:42:30,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 10:43:30,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-02 10:44:30,static/images\disaster3.jpg,No Disaster,0.8478,1
+2026-05-02 10:45:30,static/images\disaster53.jpg,No Disaster,1.0,1
+2026-05-02 10:46:30,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 10:47:30,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-02 10:48:30,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-02 10:49:30,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-02 10:50:30,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-02 10:51:30,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-02 10:52:30,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-02 10:53:30,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-02 10:54:30,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-02 10:55:30,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:01:23,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 17:01:25,static/images\disaster53.jpg,No Disaster,1.0,1
+2026-05-04 17:01:30,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-04 17:01:35,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:01:40,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:01:45,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 17:01:50,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 17:01:55,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:02:01,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-04 17:02:06,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-04 17:02:11,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:02:16,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:02:20,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 17:05:13,static/images\disaster12.jpg,No Disaster,0.9933,0
+2026-05-04 17:05:18,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-04 17:05:23,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-04 17:05:28,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 17:05:33,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:05:38,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-04 17:05:43,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-04 17:05:48,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-04 17:05:53,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-04 17:05:59,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-04 17:06:04,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:06:09,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:06:14,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 17:06:19,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:06:24,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-04 17:06:29,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-04 17:06:34,static/images\disaster12.jpg,No Disaster,0.9933,0
+2026-05-04 17:06:39,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:06:44,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:06:49,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-04 17:06:54,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:07:17,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:07:19,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-04 17:07:24,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:07:29,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-04 17:07:33,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-04 17:07:38,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 17:07:43,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:07:48,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-04 17:07:53,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:07:58,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:08:03,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 17:08:08,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:08:13,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:08:18,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-04 17:08:23,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-04 17:08:28,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 17:08:33,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-04 17:08:38,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:08:43,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 17:08:48,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-04 17:08:53,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 17:08:58,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:09:03,static/images\disaster53.jpg,No Disaster,1.0,0
+2026-05-04 17:09:08,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-04 17:09:14,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 17:09:19,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-04 17:09:24,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:09:29,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-04 17:09:35,static/images\disaster54.jpg,No Disaster,1.0,1
+2026-05-04 17:09:40,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-04 17:09:44,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 17:09:49,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-04 17:09:54,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-04 17:09:59,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-04 17:10:04,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-04 17:10:10,static/images\disaster54.jpg,No Disaster,1.0,2
+2026-05-04 17:10:15,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-04 17:10:19,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 17:10:24,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 17:10:29,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-04 17:10:35,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-04 17:10:39,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:10:44,static/images\disaster53.jpg,No Disaster,1.0,0
+2026-05-04 17:10:49,static/images\disaster3.jpg,No Disaster,0.8478,0
+2026-05-04 17:10:54,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 17:10:59,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-04 17:11:04,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-04 17:11:09,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:11:14,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:11:26,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:12:26,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-04 17:13:26,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 17:14:26,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-04 17:15:26,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:16:26,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 17:17:28,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:18:26,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-04 17:19:26,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-04 17:20:26,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-04 17:21:26,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:22:26,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-04 17:23:26,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:24:26,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-04 17:25:26,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 17:26:26,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-04 17:27:27,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-04 17:27:28,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-04 17:27:30,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-04 17:27:35,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-04 17:27:40,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 17:27:45,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-04 17:27:51,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-04 17:27:56,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-04 17:28:03,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-04 17:28:06,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 17:28:11,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:28:18,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-04 17:28:26,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 17:28:42,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-04 17:28:48,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 17:28:53,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-04 17:28:53,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-04 21:31:21,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-04 21:31:23,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-04 21:31:28,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-04 21:31:33,static/images\disaster53.jpg,No Disaster,1.0,2
+2026-05-04 21:31:38,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-04 21:31:44,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-04 21:31:49,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-04 21:31:54,static/images\disaster12.jpg,No Disaster,0.9933,2
+2026-05-04 21:31:58,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-04 21:32:03,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 21:32:08,static/images\disaster29.jpg,Landslide,0.9938,10
+2026-05-04 21:32:13,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-04 21:32:18,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 21:33:25,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 21:33:28,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-04 21:33:33,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 21:33:38,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-04 21:33:43,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 21:33:48,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-04 21:33:53,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-04 21:33:58,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 21:34:03,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 21:34:08,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-04 21:34:13,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 21:34:18,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 21:34:23,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-04 21:34:28,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-04 21:34:33,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-04 21:34:39,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-04 21:34:44,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 21:34:49,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-04 21:34:54,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-04 21:34:59,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-04 21:35:03,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 21:35:21,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-04 21:35:23,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-04 21:35:29,static/images\disaster12.jpg,No Disaster,0.9933,1
+2026-05-04 21:35:34,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-04 21:35:39,static/images\disaster3.jpg,No Disaster,0.8478,2
+2026-05-04 21:35:44,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 21:35:49,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-04 21:35:54,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 21:35:59,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 21:36:04,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-04 21:36:40,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-04 21:36:45,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 21:37:04,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-04 21:37:32,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-04 21:37:49,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 21:38:05,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-04 21:38:10,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-04 21:38:27,static/images\disaster55.jpg,No Disaster,1.0,0
+2026-05-04 21:38:33,static/images\disaster53.jpg,No Disaster,1.0,2
+2026-05-04 21:38:38,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-04 21:38:43,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-04 21:38:48,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-04 21:38:53,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-04 21:39:03,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-04 21:39:08,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-04 21:39:13,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-04 21:39:18,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-04 21:39:23,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-04 21:39:28,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-04 21:39:33,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-04 21:39:38,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 21:39:41,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-04 21:39:47,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-04 21:39:52,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-04 21:39:57,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-04 21:40:02,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-04 21:40:06,static/images\disaster55.jpg,No Disaster,1.0,1
+2026-05-06 10:59:19,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-06 10:59:21,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-06 10:59:26,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 10:59:31,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-06 11:00:10,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-06 11:00:13,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 11:00:26,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-06 11:00:31,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-06 11:00:37,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-06 11:00:41,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-06 11:00:46,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-06 11:00:51,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-06 11:00:57,static/images\disaster3.jpg,No Disaster,0.8478,2
+2026-05-06 11:01:01,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-06 11:01:06,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-06 11:01:11,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-06 11:01:17,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-06 11:01:21,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 11:01:26,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-06 11:01:32,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-06 11:01:36,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-06 11:01:42,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-06 11:01:47,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:01:52,static/images\disaster55.jpg,No Disaster,1.0,0
+2026-05-06 11:01:57,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-06 11:02:01,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-06 11:02:07,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-06 11:02:12,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-06 11:02:17,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-06 11:02:22,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-06 11:02:26,static/images\disaster54.jpg,No Disaster,1.0,0
+2026-05-06 11:02:32,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:02:37,static/images\disaster42.jpg,Fire,0.6123,4
+2026-05-06 11:02:42,static/images\disaster54.jpg,No Disaster,1.0,1
+2026-05-06 11:02:47,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-06 11:03:10,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-06 11:03:12,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-06 11:03:16,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-06 11:03:42,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 11:03:47,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-06 11:03:52,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-06 11:03:57,static/images\disaster18.jpg,Landslide,0.8058,7
+2026-05-06 11:04:02,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 11:04:07,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-06 11:04:12,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-06 11:04:17,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-06 11:04:22,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-06 11:04:27,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-06 11:04:32,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-06 11:04:36,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:04:42,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 11:04:47,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:04:52,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-06 11:05:06,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-06 11:05:23,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-06 11:05:39,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:05:41,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-06 11:05:52,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-06 11:06:05,static/images\disaster55.jpg,No Disaster,1.0,0
+2026-05-06 11:06:11,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-06 11:06:15,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-06 11:06:30,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-06 11:06:35,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 11:06:40,static/images\disaster19.jpg,Fire,1.0,10
+2026-05-06 11:06:45,static/images\disaster16.jpg,Fire,1.0,10
+2026-05-06 11:06:50,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:06:55,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 11:07:00,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-06 11:07:05,static/images\disaster47.jpg,Flood,0.8972,8
+2026-05-06 11:07:15,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-06 11:07:15,static/images\disaster55.jpg,No Disaster,1.0,2
+2026-05-06 11:07:25,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-06 11:07:25,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 11:07:40,static/images\disaster46.jpg,Flood,0.9996,10
+2026-05-06 11:07:50,static/images\disaster45.jpg,Fire,1.0,10
+2026-05-06 11:07:55,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-06 11:08:08,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-06 11:08:10,static/images\disaster22.jpg,Flood,1.0,10
+2026-05-06 11:08:20,static/images\disaster25.jpg,Flood,0.8882,8
+2026-05-06 11:08:25,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:08:31,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-06 11:08:36,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-06 11:08:41,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-06 11:08:46,static/images\disaster53.jpg,No Disaster,1.0,0
+2026-05-06 11:08:51,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-06 11:08:56,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-06 11:09:01,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-06 11:09:06,static/images\disaster54.jpg,No Disaster,1.0,1
+2026-05-06 11:09:11,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-06 11:09:16,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-06 11:09:21,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-06 11:09:26,static/images\disaster52.jpg,Landslide,0.9984,10
+2026-05-06 11:10:22,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-06 11:11:22,static/images\disaster54.jpg,No Disaster,1.0,2
+2026-05-06 11:12:22,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-06 11:13:22,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 11:14:22,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-06 11:15:21,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-06 11:16:22,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 11:17:21,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-06 11:18:09,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-06 11:18:09,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-06 11:19:30,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-06 11:20:01,static/images\disaster24.jpg,Flood,1.0,10
+2026-05-06 11:22:25,static/images\disaster17.jpg,Fire,1.0,10
+2026-05-06 11:22:45,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-06 11:23:06,static/images\disaster31.jpg,Landslide,0.584,4
+2026-05-06 11:23:07,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-06 11:27:05,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-06 11:37:51,static/images\disaster30.jpg,Landslide,0.8091,7
+2026-05-06 11:38:34,static/images\disaster32.jpg,Landslide,0.9991,10
+2026-05-06 11:39:23,static/images\disaster3.jpg,No Disaster,0.8478,0
+2026-05-06 11:39:28,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-06 12:04:30,static/images\disaster54.jpg,No Disaster,1.0,1
+2026-05-06 12:04:35,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-06 12:04:53,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-06 12:06:55,static/images\disaster21.jpg,Flood,1.0,10
+2026-05-06 12:06:55,static/images\disaster40.jpg,Landslide,0.9929,10
+2026-05-06 12:17:59,static/images\disaster26.jpg,Landslide,0.9966,10
+2026-05-06 12:20:57,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-06 12:22:08,static/images\disaster5.jpg,Fire,1.0,10
+2026-05-06 12:24:43,static/images\disaster28.jpg,Landslide,0.8297,7
+2026-05-06 12:25:42,static/images\disaster44.jpg,Landslide,0.5657,4
+2026-05-06 12:26:28,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-06 12:26:28,static/images\disaster49.jpg,Flood,0.9979,10
+2026-05-06 12:26:43,static/images\disaster6.jpg,Uncertain / Needs Review,0.4219,0
+2026-05-06 12:26:51,static/images\disaster50.jpg,Landslide,0.5304,4
+2026-05-11 08:42:05,static/images\disaster54.jpg,No Disaster,1.0,0
+2026-05-11 08:42:07,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-11 10:42:54,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-11 10:47:30,static/images\disaster27.jpg,Flood,0.9887,10
+2026-05-11 10:47:34,static/images\disaster11.jpg,Fire,1.0,10
+2026-05-11 11:04:04,static/images\disaster20.jpg,Flood,1.0,10
+2026-05-11 11:04:15,static/images\disaster12.jpg,No Disaster,0.9933,0
+2026-05-11 11:04:20,static/images\disaster1.jpg,Fire,0.9998,10
+2026-05-13 06:32:24,static/images\disaster51.jpg,Landslide,0.9453,9
+2026-05-13 06:32:43,static/images\disaster48.jpg,Landslide,0.5832,4
+2026-05-13 06:32:47,static/images\disaster15.jpg,Flood,0.4823,4
+2026-05-13 06:32:50,static/images\disaster10.jpg,Landslide,0.5037,4
+2026-05-13 06:32:56,static/images\disaster4.jpg,Flood,0.6201,4
+2026-05-13 06:33:00,static/images\disaster9.jpg,Fire,1.0,10
+2026-05-16 23:00:31,static/images\disaster2.jpg,Flood,0.9987,10
+2026-05-16 23:07:32,static/images\disaster8.jpg,Flood,0.7263,5
+2026-05-16 23:07:38,static/images\disaster54.jpg,No Disaster,1.0,0
+2026-05-16 23:07:43,static/images\disaster13.jpg,Fire,0.5149,4
+2026-05-16 23:07:55,static/images\disaster11.jpg,Fire,1.0,10

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Disaster Monitoring Dashboard</title>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <h1>🌍 Disaster Monitoring Dashboard</h1>
+
+    <!-- ========================= -->
+    <!-- DISASTER IMAGE -->
+    <!-- ========================= -->
+
+    <div class="image-section">
+
+        <img id="disaster-image"
+             src=""
+             alt="Disaster Image"
+             width="500">
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- PREDICTION DETAILS -->
+    <!-- ========================= -->
+
+    <div class="prediction-section">
+
+        <h2 id="disaster-type">
+
+            Type: Loading...
+
+        </h2>
+
+        <h3 id="confidence">
+
+            Confidence: --%
+
+        </h3>
+
+        <h3 id="severity">
+
+            Severity: --/10
+
+        </h3>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- BUTTONS -->
+    <!-- ========================= -->
+
+    <div class="button-section">
+
+        <button onclick="getSafeRoute()">
+
+            🚑 Generate Safe Route
+
+        </button>
+
+        <button id="evac-btn"
+                onclick="completeEvacuation()">
+
+            ✅ Evacuation Completed
+
+        </button>
+
+        <button onclick="openHeatmap()">
+
+            🗺 View Heatmap
+
+        </button>
+
+        <button onclick="window.location.href='/history'">
+
+            📋 Evacuation History
+
+        </button>
+
+        <button onclick="predictRisk()">
+
+            📈 Predict Risk
+
+        </button>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- SAFE ROUTES -->
+    <!-- ========================= -->
+
+    <div class="route-section">
+
+        <h3 id="safe-route"></h3>
+
+    </div>
+
+</div>
+
+<script>
+
+    // =====================================
+    // GLOBAL VARIABLES
+    // =====================================
+
+    let currentDisasterType = "";
+
+    let evacuationPending = false;
+
+    let alertSent = false;
+
+    // =====================================
+    // LOAD DISASTER DATA
+    // =====================================
+
+    function loadDisasterData() {
+
+        // STOP NEXT DISASTER
+        // UNTIL EVACUATION COMPLETE
+
+        if (evacuationPending) {
+
+            return;
+        }
+
+        fetch("/get_image")
+
+            .then(res => res.json())
+
+            .then(data => {
+
+                currentDisasterType = data.type;
+
+                // =====================================
+                // UPDATE IMAGE
+                // =====================================
+
+                if(data.image){
+
+                    document.getElementById(
+                        "disaster-image"
+                    ).src =
+
+                        data.image +
+                        "?t=" +
+                        new Date().getTime();
+                }
+
+                // =====================================
+                // UPDATE TYPE
+                // =====================================
+
+                document.getElementById(
+                    "disaster-type"
+                ).innerText =
+
+                    "Type: " + data.type;
+
+                // =====================================
+                // UPDATE CONFIDENCE
+                // =====================================
+
+                document.getElementById(
+                    "confidence"
+                ).innerText =
+
+                    "Confidence: " +
+                    data.confidence +
+                    "%";
+
+                // =====================================
+                // UPDATE SEVERITY
+                // =====================================
+
+                document.getElementById(
+                    "severity"
+                ).innerText =
+
+                    "Severity: " +
+                    data.severity +
+                    "/10";
+
+                // =====================================
+                // NO DISASTER
+                // =====================================
+
+                if (
+
+                    data.type === "No Disaster" ||
+
+                    data.type ===
+                    "Uncertain / Needs Review"
+
+                ) {
+
+                    document.getElementById(
+                        "evac-btn"
+                    ).style.display = "none";
+
+                    evacuationPending = false;
+
+                    alertSent = false;
+                }
+
+                // =====================================
+                // REAL DISASTER DETECTED
+                // =====================================
+
+                else {
+
+                    document.getElementById(
+                        "evac-btn"
+                    ).style.display =
+
+                        "inline-block";
+
+                    evacuationPending = true;
+
+                    // =====================================
+                    // PREVENT MULTIPLE ALERTS
+                    // =====================================
+
+                    if(alertSent){
+
+                        return;
+                    }
+
+                    alertSent = true;
+
+                    // =====================================
+                    // GENERATE ROUTES FIRST
+                    // =====================================
+
+                    fetch("/safe_route")
+
+                        .then(res => res.json())
+
+                        .then(routeData => {
+
+                            // =====================================
+                            // SEND ALERT EMAIL
+                            // =====================================
+
+                            fetch("/send_alert", {
+
+                                method: "POST",
+
+                                headers: {
+
+                                    "Content-Type":
+                                    "application/json"
+                                },
+
+                                body: JSON.stringify({
+
+                                    disaster_type:
+                                    data.type,
+
+                                    severity:
+                                    data.severity
+                                })
+
+                            })
+
+                            .then(res => res.json())
+
+                            .then(alertData => {
+
+                                alert(
+
+                                    "🚨 DISASTER DETECTED 🚨\n\n" +
+
+                                    "Disaster Type: " +
+
+                                    data.type +
+
+                                    "\n\n" +
+
+                                    "Severity Level: " +
+
+                                    data.severity +
+
+                                    "/10\n\n" +
+
+                                    "Emergency Alert Sent To:\n\n" +
+
+                                    alertData.department +
+
+                                    "\n\n" +
+
+                                    "Generate Safe Routes And Complete Evacuation."
+
+                                );
+
+                            })
+
+                            .catch(err => {
+
+                                console.error(
+
+                                    "ALERT ERROR:",
+
+                                    err
+                                );
+
+                            });
+
+                        });
+
+                }
+
+            })
+
+            .catch(err => {
+
+                console.error(
+
+                    "LOAD ERROR:",
+
+                    err
+                );
+
+            });
+    }
+
+    // =====================================
+    // GENERATE SAFE ROUTES
+    // =====================================
+
+    function getSafeRoute() {
+
+        fetch("/safe_route")
+
+            .then(res => res.json())
+
+            .then(data => {
+
+                let html =
+
+                    "<h2>🚑 Available Safe Routes</h2><br>";
+
+                data.routes.forEach((route, index) => {
+
+                    html += `
+
+                        <div style="
+                            background:#ffffff;
+                            padding:15px;
+                            margin-bottom:15px;
+                            border-radius:10px;
+                            box-shadow:0 2px 8px rgba(0,0,0,0.2);
+                        ">
+
+                            <h3>
+                                Route ${index + 1}
+                            </h3>
+
+                            <p>
+                                <b>Shelter:</b>
+                                ${route.name}
+                            </p>
+
+                            <p>
+                                <b>Distance:</b>
+                                ${route.distance} km
+                            </p>
+
+                            <p>
+                                <b>ETA:</b>
+                                ${route.eta} mins
+                            </p>
+
+                            <p>
+                                <b>Coordinates:</b>
+                                (${route.lat},
+                                ${route.lng})
+                            </p>
+
+                        </div>
+                    `;
+                });
+
+                document.getElementById(
+                    "safe-route"
+                ).innerHTML = html;
+
+                // =====================================
+                // OPEN MAP
+                // =====================================
+
+                window.open(
+                    "/safe_route_map",
+                    "_blank"
+                );
+
+            })
+
+            .catch(err => {
+
+                console.error(
+
+                    "SAFE ROUTE ERROR:",
+
+                    err
+                );
+
+            });
+    }
+
+    // =====================================
+    // COMPLETE EVACUATION
+    // =====================================
+
+    function completeEvacuation() {
+
+        const disasterType =
+
+            document.getElementById(
+                "disaster-type"
+            )
+
+            .innerText.replace(
+                "Type: ",
+                ""
+            );
+
+        // =====================================
+        // NO DISASTER CHECK
+        // =====================================
+
+        if (
+
+            disasterType === "No Disaster" ||
+
+            disasterType ===
+            "Uncertain / Needs Review"
+
+        ) {
+
+            alert("No evacuation required.");
+
+            evacuationPending = false;
+
+            alertSent = false;
+
+            loadDisasterData();
+
+            return;
+        }
+
+        // =====================================
+        // SURVEY INPUTS
+        // =====================================
+
+        const victims = prompt(
+
+            "Enter Number of Victims:"
+        );
+
+        if (!victims) return;
+
+        const rescued = prompt(
+
+            "Enter Number of Rescued People:"
+        );
+
+        if (!rescued) return;
+
+        const severity = prompt(
+
+            "Enter Final Disaster Severity (1-10):"
+        );
+
+        if (!severity) return;
+
+        // =====================================
+        // SAVE EVACUATION
+        // =====================================
+
+        fetch("/complete_evacuation", {
+
+            method: "POST",
+
+            headers: {
+
+                "Content-Type":
+                "application/json"
+            },
+
+            body: JSON.stringify({
+
+                disaster_type:
+                disasterType,
+
+                victims:
+                victims,
+
+                rescued:
+                rescued,
+
+                final_severity:
+                severity
+            })
+
+        })
+
+        .then(res => res.json())
+
+        .then(data => {
+
+            alert(data.message);
+
+            // ENABLE NEXT DISASTER
+
+            evacuationPending = false;
+
+            alertSent = false;
+
+            // CLEAR ROUTES
+
+            document.getElementById(
+                "safe-route"
+            ).innerHTML = "";
+
+            // LOAD NEXT DISASTER
+
+            loadDisasterData();
+
+        })
+
+        .catch(err => {
+
+            console.error(
+
+                "EVACUATION ERROR:",
+
+                err
+            );
+
+            alert(
+
+                "Failed to save evacuation data."
+            );
+
+        });
+    }
+
+    // =====================================
+    // OPEN HEATMAP
+    // =====================================
+
+    function openHeatmap() {
+
+        fetch("/heatmap")
+
+            .then(res => res.json())
+
+            .then(() => {
+
+                window.open(
+
+                    "/heatmap_view",
+
+                    "_blank"
+                );
+
+            })
+
+            .catch(err => {
+
+                console.error(
+
+                    "HEATMAP ERROR:",
+
+                    err
+                );
+
+            });
+    }
+
+    // =====================================
+    // PREDICT RISK
+    // =====================================
+
+    function predictRisk() {
+
+        const severity = prompt(
+
+            "Enter Severity (1-10):"
+        );
+
+        if (!severity) return;
+
+        const victims = prompt(
+
+            "Enter Number of Victims:"
+        );
+
+        if (!victims) return;
+
+        const rescued = prompt(
+
+            "Enter Number of Rescued:"
+        );
+
+        if (!rescued) return;
+
+        const form =
+            document.createElement("form");
+
+        form.method = "POST";
+
+        form.action = "/predict_risk";
+
+        const fields = {
+
+            severity: severity,
+
+            victims: victims,
+
+            rescued: rescued
+        };
+
+        for (const key in fields) {
+
+            const input =
+                document.createElement("input");
+
+            input.type = "hidden";
+
+            input.name = key;
+
+            input.value = fields[key];
+
+            form.appendChild(input);
+        }
+
+        document.body.appendChild(form);
+
+        form.submit();
+    }
+
+    // =====================================
+    // INITIAL LOAD
+    // =====================================
+
+    loadDisasterData();
+
+    // =====================================
+    // AUTO REFRESH
+    // =====================================
+
+    setInterval(
+
+        loadDisasterData,
+
+        5000
+    );
+
+</script>
+
+</body>
+
+</html>

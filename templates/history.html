@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Evacuation History</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .history-container {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #222;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        thead {
+            background: crimson;
+            color: white;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        tbody tr:hover {
+            background: #f1f7ff;
+        }
+
+        .back-btn {
+            display: block;
+            width: fit-content;
+            margin: 30px auto 0;
+            text-decoration: none;
+            background: crimson;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .back-btn:hover {
+            opacity: 0.9;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="history-container">
+
+    <h1>📋 Evacuation History</h1>
+
+    {% if records %}
+    <table>
+        <thead>
+            <tr>
+                <th>Disaster Type</th>
+                <th>Victims</th>
+                <th>Rescued</th>
+                <th>Final Severity</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for row in records %}
+            <tr>
+                <td>{{ row["Disaster Type"] }}</td>
+                <td>{{ row["Victims"] }}</td>
+                <td>{{ row["Rescued"] }}</td>
+                <td>{{ row["Final Severity"] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+        <div class="empty">No evacuation records found.</div>
+    {% endif %}
+
+    <a href="/dashboard" class="back-btn">← Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

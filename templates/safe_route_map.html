@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Safe Route Map</title>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css"/>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #map {
+            height: 100vh;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+<script>
+
+    const disasterLat = {{ disaster_lat }};
+    const disasterLng = {{ disaster_lng }};
+    const routes = {{ routes|tojson }};
+
+    const colors = ["red", "blue", "green"];
+
+    const map = L.map('map').setView(
+        [disasterLat, disasterLng],
+        13
+    );
+
+    L.tileLayer(
+        'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+        { maxZoom: 19 }
+    ).addTo(map);
+
+    // Disaster marker
+    L.marker([disasterLat, disasterLng])
+        .addTo(map)
+        .bindPopup("🚨 Disaster Location")
+        .openPopup();
+
+    // Draw all safe routes
+    routes.forEach((route, index) => {
+
+        L.marker([route.lat, route.lng])
+            .addTo(map)
+            .bindPopup("🏥 " + route.name);
+
+        L.Routing.control({
+            waypoints: [
+                L.latLng(disasterLat, disasterLng),
+                L.latLng(route.lat, route.lng)
+            ],
+
+            routeWhileDragging: false,
+            draggableWaypoints: false,
+            addWaypoints: false,
+            show: false,
+
+            lineOptions: {
+                styles: [{
+                    color: colors[index % colors.length],
+                    weight: 6
+                }]
+            }
+
+        }).addTo(map);
+    });
+
+</script>
+
+</body>
+</html>
